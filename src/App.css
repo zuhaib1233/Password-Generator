@@ -1,0 +1,66 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.card {
+  width: 380px;
+  background: #111;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.password-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.password-box input {
+  flex: 1;
+  padding: 10px;
+  background: #222;
+  border: none;
+  color: #0f0;
+  font-family: monospace;
+  border-radius: 6px;
+}
+
+.password-box button {
+  background: #00ff9c;
+  color: #000;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.controls {
+  color: #fff;
+}
+
+.range {
+  margin-bottom: 15px;
+}
+
+.options {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.options label {
+  display: flex;
+  gap: 2px;
+  cursor: pointer;
+}
